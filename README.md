@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Kalyan%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Java%20Backend%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Kalyan%20Ram%20P%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Java%20Backend%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%7C+REST+API+Developer;Full+Stack+Application+Builder;Problem+Solver+%7C+Continuous+Learner;Building+with+AI-Powered+Development+Tools" alt="Typing SVG"/>
