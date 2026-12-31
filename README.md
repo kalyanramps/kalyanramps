@@ -3,15 +3,23 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,45:172554,100:164E63&height=230&section=header&text=KALYAN%20RAM%20P%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=JAVA%20BACKEND%20%7C%20FULL%20STACK%20ENGINEER&descAlignY=60&descSize=17" width="100%" alt="Kalyan - Java Backend Developer"/>
 
 <a href="https://github.com/kalyanramps">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+%7C+REST+API+Engineer;Full+Stack+Application+Developer;Building+Scalable+Backend+Applications;AI-Assisted+Software+Engineering" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+%7C+Spring+MVC+%7C+Spring+Data+JPA;REST+API+Engineer;Full+Stack+Application+Developer;Building+Scalable+Backend+Applications;AI-Assisted+Software+Engineering" alt="Typing animation"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/kalyanramps"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/kalyan-ram-p-s-26125525a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/KalyanRamPS/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://github.com/kalyanramps?tab=followers"><img src="https://img.shields.io/github/followers/kalyanramps?style=for-the-badge&logo=github&label=Followers&color=172554" alt="Followers"/></a>
+<a href="https://github.com/kalyanramps">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/kalyan-ram-p-s-26125525a/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://leetcode.com/u/KalyanRamPS/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="https://github.com/kalyanramps?tab=followers">
+<img src="https://img.shields.io/github/followers/kalyanramps?style=for-the-badge&logo=github&label=Followers&color=172554" alt="Followers"/>
+</a>
 
 </div>
 
@@ -19,9 +27,11 @@
 
 ## 👨‍💻 About Me
 
-B.E. Information Science & Engineering graduate focused on **Java Backend Development and Full Stack Engineering**. I enjoy designing backend services, building RESTful APIs, integrating databases, and developing practical software applications.
+Hello! I'm **Kalyan**, a 2026 B.E. Information Science & Engineering graduate from The Oxford College of Engineering, VTU.
 
-I'm also exploring AI-assisted software engineering to improve development workflows, accelerate implementation, and solve complex engineering problems.
+I'm focused on **Java Backend Development and Full Stack Engineering**, with an interest in building scalable backend services, RESTful APIs, database-driven applications and practical software solutions.
+
+I also explore AI-assisted software engineering to improve development workflows, accelerate implementation and solve engineering problems.
 
 <table>
 <tr>
@@ -50,7 +60,7 @@ I'm also exploring AI-assisted software engineering to improve development workf
 | **Backend** | Spring Boot, Spring MVC, Spring Data JPA |
 | **Frontend** | React, HTML, CSS |
 | **Database** | PostgreSQL, MySQL, MongoDB |
-| **Tools** | Git, Docker, Postman |
+| **Tools** | Git, Docker, Postman, Antigravity |
 
 </td>
 </tr>
@@ -62,49 +72,58 @@ I'm also exploring AI-assisted software engineering to improve development workf
 
 <table>
 <tr>
-<td width="180"><b>💻 Languages</b></td>
+<td width="180"><b>💻 Programming Languages</b></td>
 <td>
 <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Programming languages"/>
 </td>
 </tr>
+
 <tr>
-<td><b>🚀 Backend</b></td>
+<td><b>🚀 Backend Development</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" alt="Backend technologies"/>
-<br/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" alt="Spring, Hibernate and Maven"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring MVC"/>
+<img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA"/>
+<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+<img src="https://img.shields.io/badge/REST%20APIs-2563EB?style=for-the-badge" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </td>
 </tr>
+
 <tr>
-<td><b>🎨 Frontend</b></td>
+<td><b>🎨 Frontend Development</b></td>
 <td>
 <img src="https://skillicons.dev/icons?i=react,vite,html,css,js" alt="Frontend technologies"/>
 </td>
 </tr>
+
 <tr>
 <td><b>🗄️ Databases</b></td>
 <td>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases"/>
 </td>
 </tr>
+
 <tr>
-<td><b>🔧 Tools</b></td>
+<td><b>🔧 Tools & Platforms</b></td>
 <td>
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea" alt="Development tools"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/>
 </td>
 </tr>
+
 <tr>
-<td><b>🤖 AI Development</b></td>
+<td><b>🤖 AI Development Tools</b></td>
 <td>
-<img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
+<img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor"/>
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
 </td>
 </tr>
 </table>
@@ -122,7 +141,7 @@ I'm also exploring AI-assisted software engineering to improve development workf
 - Implemented CRUD operations and database interactions.
 - Worked with React and JavaScript for full-stack development.
 - Performed API testing and validation using Postman.
-- Worked with backend integration, validation and application development.
+- Worked on backend integration, application validation and development.
 
 ---
 
@@ -137,13 +156,19 @@ I'm also exploring AI-assisted software engineering to improve development workf
 
 A Java-based banking application focused on backend operations and database management.
 
-- 35+ REST APIs
-- Banking operations
-- CRUD functionality
-- Database integration
-- Layered backend development
+- Developed 35+ REST APIs.
+- Implemented banking operations.
+- Built CRUD functionality.
+- Integrated PostgreSQL database.
+- Followed layered backend architecture.
 
 `Java` `Spring Boot` `Spring Data JPA` `PostgreSQL` `REST APIs` `Postman`
+
+<p>
+<a href="https://github.com/kalyanramps/FINOVA">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="FINOVA Repository"/>
+</a>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -153,15 +178,22 @@ A Java-based banking application focused on backend operations and database mana
 
 A backend-focused flight booking application with REST API architecture.
 
-- 30+ REST APIs
-- Flight booking functionality
-- Backend business logic
-- API validation and testing
+- Developed 30+ REST APIs.
+- Implemented flight booking functionality.
+- Developed backend business logic.
+- Tested and validated API endpoints.
 
 `Java` `Spring Boot` `REST APIs` `Postman`
 
+<p>
+<a href="https://github.com/kalyanramps/SkyBook">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="SkyBook Repository"/>
+</a>
+</p>
+
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -170,12 +202,18 @@ A backend-focused flight booking application with REST API architecture.
 
 A full-stack urban mobility application with authentication and access control.
 
-- 20+ REST APIs
-- JWT authentication
-- Role-Based Access Control
-- React integration
+- Developed 20+ REST APIs.
+- Implemented JWT authentication.
+- Added Role-Based Access Control.
+- Integrated backend services with React.
 
-`Java` `Spring Boot` `React` `JWT` `REST APIs` `Postman`
+`Java` `Spring Boot` `React` `JWT` `RBAC` `REST APIs`
+
+<p>
+<a href="https://github.com/kalyanramps/RideX">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="RideX Repository"/>
+</a>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -185,36 +223,43 @@ A full-stack urban mobility application with authentication and access control.
 
 An agriculture supply chain management application.
 
-- 40+ REST APIs
-- Supply chain management
-- QR-based tracking concepts
-- Blockchain concepts
+- Developed 40+ REST APIs.
+- Implemented supply chain management functionality.
+- Explored QR-based tracking concepts.
+- Explored blockchain concepts.
 
-`Java` `Spring Boot` `MySQL` `React` `IoT` `JWT` `REST APIs` `Postman`
+`Java` `Spring Boot` `MySQL` `React` `JWT` `REST APIs`
+
+<p>
+<a href="https://github.com/kalyanramps/Agro-Trust">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Agro Trust Repository"/>
+</a>
+</p>
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
 ### 🩸 Sweety
 **Blood Glucose Tracker**
 
-A full-stack application developed as part of Upskilling Myself to AI Native Full Stack Developer.
+A full-stack application developed as part of the Junior Full Stack Developer – JavaScript & AI assignment.
 
-- User authentication with JWT
-- Personal glucose reading management
-- Four daily reading slots
-- Monthly analytics and reports
-- Pagination and validation
-- Automated tests
-- Docker Compose deployment configuration
+- Implemented JWT-based user authentication.
+- Developed personal glucose reading management.
+- Added four daily reading slots.
+- Implemented monthly analytics and reports.
+- Added pagination and input validation.
+- Developed automated tests using Vitest and React Testing Library.
+- Configured Docker Compose with Asia/Kolkata timezone support.
 
-`React` `Node.js` `Express.js` `PostgreSQL` `JWT` `Docker`
+`React` `Vite` `Node.js` `Express.js` `PostgreSQL` `JWT` `Docker`
 
 <p>
 <a href="https://github.com/kalyanramps/Sweety-Blood-Glucose-Tracker">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Sweety project"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Sweety Repository"/>
 </a>
 </p>
 
@@ -226,7 +271,7 @@ A full-stack application developed as part of Upskilling Myself to AI Native Ful
 
 ## 🏗️ Backend Engineering Architecture
 
-My approach to backend development focuses on separation of concerns, maintainability, and structured application architecture.
+My approach to backend development focuses on separation of concerns, maintainability, structured application architecture and secure API development.
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#172554','primaryBorderColor':'#38BDF8','primaryTextColor':'#FFFFFF','lineColor':'#38BDF8','secondaryColor':'#164E63','tertiaryColor':'#0F172A'}}}%%
@@ -254,7 +299,7 @@ I integrate modern AI-powered development tools into my software engineering wor
 - REST API development and integration.
 - Generating documentation and test scenarios.
 - Reviewing and validating AI-generated code.
-- Secure coding awareness.
+- Secure coding awareness and implementation.
 
 **Tools I work with:**
 
@@ -273,12 +318,15 @@ flowchart TB
     SE --> BE[Backend Engineering]
     SE --> FE[Full Stack Development]
     SE --> AI[AI-Assisted Development]
-    BE --> B1["Java · Spring Boot<br/>REST APIs · SQL"]
+
+    BE --> B1["Java · Spring Boot<br/>Spring MVC · Spring Data JPA<br/>REST APIs · SQL"]
     FE --> F1["React · JavaScript<br/>Frontend Integration"]
     AI --> A1["Antigravity · Codex<br/>Claude · Copilot"]
+
     B1 --> SD[Software Design & Architecture]
     F1 --> SD
     A1 --> SD
+
     SD --> DSA[Problem Solving & DSA]
 ```
 
@@ -294,12 +342,13 @@ flowchart TB
 <tr>
 <td width="50%" valign="top">
 
-**Backend Engineering**
+### Backend Engineering
 
 - Advanced Java
 - Spring Boot
-- Spring Security
+- Spring MVC
 - Spring Data JPA
+- Spring Security
 - REST API Design
 - Microservices Concepts
 - Database Optimization
@@ -307,7 +356,7 @@ flowchart TB
 </td>
 <td width="50%" valign="top">
 
-**Software Engineering**
+### Software Engineering
 
 - Object-Oriented Design
 - Design Patterns
@@ -316,6 +365,7 @@ flowchart TB
 - Docker
 - AI-Assisted Development
 - Code Quality
+- Scalable Architecture Concepts
 
 </td>
 </tr>
@@ -327,9 +377,13 @@ flowchart TB
 
 <div align="center">
 
-<!-- <img src="https://github-readme-stats.vercel.app/api?username=kalyanramps&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics"/>
+<a href="https://github.com/kalyanramps">
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=kalyanramps&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics"/> -->
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyanramps&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Most used languages"/> -->
+<a href="https://github.com/kalyanramps?tab=repositories">
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyanramps&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Most used languages"/> -->
+</a>
 
 <br/><br/>
 
@@ -338,10 +392,6 @@ flowchart TB
 <br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=kalyanramps&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution graph"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=kalyanramps&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
 
 </div>
 
