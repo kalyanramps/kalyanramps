@@ -19,22 +19,62 @@
 
 
 
-<div align="center">
+<!-- <div align="center">
 
 <!-- Animated Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:172554,55:164E63,80:0E7490,100:06B6D4&height=260&section=header&text=KALYAN%20RAM%20P%20S&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%7C%20JAVA%20BACKEND%20%7C%20AI-NATIVE%20ENGINEER&descAlignY=58&descSize=16" width="100%" alt="Kalyan Ram P S - Java Full Stack and Backend Developer"/>
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:172554,55:164E63,80:0E7490,100:06B6D4&height=260&section=header&text=KALYAN%20RAM%20P%20S&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%7C%20JAVA%20BACKEND%20%7C%20AI-NATIVE%20ENGINEER&descAlignY=58&descSize=16" width="100%" alt="Kalyan Ram P S - Java Full Stack and Backend Developer"/> -->
+
+<!-- Animated Typing Introduction -->
+<!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=55&lines=Hi%2C+I'm+Kalyan+Ram+P+S+%F0%9F%91%8B;Java+Full+Stack+Developer;Java+Backend+Developer+%7C+Spring+Boot;AI-Native+Software+Engineer;Building+RESTful+APIs+%26+Scalable+Applications;Turning+Ideas+Into+Working+Software" alt="Animated introduction"/> -->
+
+<!-- <br/>
+
+<!-- Professional Tagline -->
+<!-- <p> -->
+  <!-- <b>Building Scalable Applications | Solving Problems | Learning Continuously</b> -->
+<!-- </p> -->
+
+<!-- Highlight Badges -->
+<!-- <img src="https://img.shields.io/badge/JAVA-BACKEND-007396?style=for-the-badge&logo=openjdk&logoColor=white"/> -->
+<!-- <img src="https://img.shields.io/badge/SPRING_BOOT-FULL_STACK-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/> -->
+<!-- <img src="https://img.shields.io/badge/AI-NATIVE_ENGINEERING-2563EB?style=for-the-badge&logo=openai&logoColor=white"/> --> -->
+
+<!-- <br/><br/> -->
+
+<!-- Development Philosophy -->
+<!-- <img src="https://img.shields.io/badge/BUILD-APPLICATIONS-0EA5E9?style=for-the-badge"/> -->
+<!-- <img src="https://img.shields.io/badge/LEARN-EVERYDAY-164E63?style=for-the-badge"/> -->
+<!-- <img src="https://img.shields.io/badge/ENGINEER-WITH-PURPOSE-2563EB?style=for-the-badge"/> -->
+
+<!-- </div> --> -->
+
+
+
+
+<div align="center">
+
+<!-- Reference Profile -->
+<a href="https://chatgpt.com/s/i_6b36d3654ce08191bcce76ce2992191d">
+  Profile Design Reference
+</a>
+
+<br/><br/>
+
+<!-- Animated Gradient Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:172554,55:164E63,80:0E7490,100:06B6D4&height=260&section=header&text=KALYAN%20RAM%20P%20S&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%7C%20JAVA%20BACKEND%20%7C%20AI-NATIVE%20ENGINEER&descAlignY=58&descSize=16" width="100%" alt="Kalyan Ram P S - Software Engineer"/>
+
+<br/>
 
 <!-- Animated Typing Introduction -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=55&lines=Hi%2C+I'm+Kalyan+Ram+P+S+%F0%9F%91%8B;Java+Full+Stack+Developer;Java+Backend+Developer+%7C+Spring+Boot;AI-Native+Software+Engineer;Building+RESTful+APIs+%26+Scalable+Applications;Turning+Ideas+Into+Working+Software" alt="Animated introduction"/>
 
 <br/>
 
-<!-- Professional Tagline -->
 <p>
   <b>Building Scalable Applications | Solving Problems | Learning Continuously</b>
 </p>
 
-<!-- Highlight Badges -->
+<!-- Technology Badges -->
 <img src="https://img.shields.io/badge/JAVA-BACKEND-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/SPRING_BOOT-FULL_STACK-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/AI-NATIVE_ENGINEERING-2563EB?style=for-the-badge&logo=openai&logoColor=white"/>
