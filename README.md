@@ -15,13 +15,15 @@
 <br/>
 
 <!-- Animated Typing Introduction -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=55&lines=Hi%2C+I'm+Kalyan+Ram+P+S+%F0%9F%91%8B;Java+Full+Stack+Developer;Java+Backend+Developer+%7C+Spring+Boot;AI-Native+Software+Engineer;Building+RESTful+APIs+%26+Scalable+Applications;Turning+Ideas+Into+Working+Software" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2200&pause=700&color=38BDF8&center=true&vCenter=true&width=850&height=65&lines=%3E+Initializing+Developer+Profile...;public+class+Kalyan+%7B+%F0%9F%91%8B;Java+%7C+Spring+Boot+%7C+REST+APIs;Building+Backend+Systems+%26+Full+Stack+Apps;Debugging+%7C+Problem+Solving+%7C+Building;AI-Native+%7C+AI-Assisted+Engineering;System.out.println(%22Let's+Build+Something+Great!%22);" alt="Animated coding introduction"/>
+
 
 <br/>
 
-<p>
+<p style="text-align: center;">
   <b>Building Scalable Applications | Solving Problems | Learning Continuously</b>
 </p>
+
 
 <!-- Technology Badges -->
 <img src="https://img.shields.io/badge/JAVA-BACKEND-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -40,9 +42,12 @@
 </div>
 
 
-<a href="https://github.com/kalyanramps">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+%7C+Spring+MVC+%7C+Spring+Data+JPA;REST+API+Engineer;Full+Stack+Application+Developer;Building+Scalable+Backend+Applications;AI-Assisted+Software+Engineering" alt="Typing animation"/>
-</a>
+<p align="center">
+  <a href="https://github.com/kalyanramps">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+%7C+Spring+MVC+%7C+Spring+Data+JPA;REST+API+Engineer;Full+Stack+Application+Developer;Building+Scalable+Backend+Applications;AI-Assisted+Software+Engineering" alt="Typing animation"/>
+  </a>
+</p>
+
 
 <br/><br/>
 
