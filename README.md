@@ -297,7 +297,7 @@ I'm also exploring AI-assisted software engineering to improve development workf
 | **Education** | B.E. ISE, 2026 |
 | **CGPA** | 8.51/10 |
 | **Languages** | Java, JavaScript, SQL |
-| **Backend** | Spring Boot, Spring MVC |
+| **Backend** | Spring Boot, Spring MVC, Spring Data JPA |
 | **Frontend** | React, HTML, CSS |
 | **Database** | PostgreSQL, MySQL, MongoDB |
 | **Tools** | Git, Docker, Postman |
@@ -450,7 +450,7 @@ An agriculture supply chain management application.
 ### 🩸 Sweety
 **Blood Glucose Tracker**
 
-A full-stack application developed as part of a Junior Full Stack Developer assignment.
+A full-stack application developed as part of Upskilling Myself to AI Native Full Stack Developer.
 
 - User authentication with JWT
 - Personal glucose reading management
@@ -577,9 +577,9 @@ flowchart TB
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kalyanramps&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=kalyanramps&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyanramps&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Most used languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyanramps&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Most used languages"/> -->
 
 <br/><br/>
 
