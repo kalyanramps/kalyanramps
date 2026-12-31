@@ -1,6 +1,20 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,45:172554,100:164E63&height=230&section=header&text=KALYAN%20RAM%20P%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=JAVA%20BACKEND%20%7C%20FULL%20STACK%20ENGINEER&descAlignY=60&descSize=17" width="100%" alt="Kalyan - Java Backend Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:172554,65:164E63,100:0891B2&height=250&section=header&text=KALYAN%20RAM%20P%20S&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=JAVA%20BACKEND%20%7C%20FULL%20STACK%20ENGINEER&descAlignY=60&descSize=18" width="100%" alt="Kalyan Ram P S - Software Engineer"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Kalyan+Ram+P+S+%F0%9F%91%8B;Java+%7C+Spring+Boot+Developer;Spring+MVC+%7C+Spring+Data+JPA;Building+RESTful+APIs+%26+Full+Stack+Apps;AI-Assisted+Software+Engineering;Turning+Ideas+Into+Working+Applications" alt="Animated introduction"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/BUILD-APPLICATIONS-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LEARN-EVERYDAY-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ENGINEER-WITH-PURPOSE-2563EB?style=for-the-badge"/>
+
+</div>
+
 
 <a href="https://github.com/kalyanramps">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+%7C+Spring+MVC+%7C+Spring+Data+JPA;REST+API+Engineer;Full+Stack+Application+Developer;Building+Scalable+Backend+Applications;AI-Assisted+Software+Engineering" alt="Typing animation"/>
