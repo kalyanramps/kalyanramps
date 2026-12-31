@@ -6,10 +6,13 @@
 <br/><br/>
 
 <!-- Animated Gradient Header -->
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:172554,55:164E63,80:0E7490,100:06B6D4&height=260&section=header&text=KALYAN%20RAM%20P%20S&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%7C%20JAVA%20BACKEND%20%7C%20AI-NATIVE%20ENGINEER&descAlignY=58&descSize=16" width="100%" alt="Kalyan Ram P S - Software Engineer"/> -->
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:0F172A,50:172554,75:164E63,100:0891B2&height=260&section=header&text=KALYAN%20RAM%20P%20S&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%7C%20JAVA%20BACKEND%20%7C%20AI-NATIVE%20ENGINEER&descAlignY=60&descSize=16" width="100%" alt="Kalyan Ram P S | Java Full Stack Developer | Java Backend Developer | AI-Native Engineer"/>
+
+
+
+
+
 
 
 <br/>
@@ -485,6 +488,8 @@ Open to entry-level software development opportunities in India.
 <div align="center">
 
 ### Building. Learning. Engineering. Improving.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=1800&pause=900&color=00F7FF&center=true&vCenter=true&width=850&height=100&lines=%3E_+KALYAN+RAM+P+S;%3E_+JAVA+FULL+STACK+DEVELOPER;%3E_+JAVA+BACKEND+ENGINEER;%3E_+AI-NATIVE+SOFTWARE+ENGINEER" alt="Kalyan Ram P S - Animated Coding Terminal"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,45:172554,100:164E63&height=130&section=footer" width="100%" alt="Footer banner"/>
 
