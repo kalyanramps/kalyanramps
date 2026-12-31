@@ -397,20 +397,6 @@ flowchart TB
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kalyanramps/kalyanramps/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kalyanramps/kalyanramps/output/github-contribution-grid-snake.svg"/>
-<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/kalyanramps/kalyanramps/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</picture>
-
-</div>
-
----
-
 ## 🏁 Engineering Goals 2027
 
 - [x] Build Java and Spring Boot backend applications.
